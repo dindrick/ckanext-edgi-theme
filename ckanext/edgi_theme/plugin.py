@@ -18,3 +18,4 @@ class EDGI_Theme(plugins.SingletonPlugin):
         # 'templates' is the path to the templates dir, relative to this
         # plugin.py file.
         toolkit.add_template_directory(config, 'templates')
+        toolkit.add_public_directory(config, 'public')
