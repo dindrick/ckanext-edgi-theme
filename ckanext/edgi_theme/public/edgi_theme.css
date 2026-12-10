@@ -41,11 +41,27 @@
   box-shadow: inset 0px 0px 2px 0px rgba(0, 0, 0, 0.7);
 }
 
+.masthead .main-navbar ul li a {
+    color: #747270;
+}
+
+.masthead .main-navbar ul li:hover a, .masthead .main-navbar ul li:focus a, .masthead .main-navbar ul li.active a {
+    background-color: #EEEBE6;
+    color: #747270;
+}
 
 /* ===========================================
    The content in the middle of the front page
    =========================================== */
 
+   
+body {
+  color: #092439;
+}
+
+li {
+  color: #092439;
+}
 /* Remove the "box shadow" effect around various boxes on the page. */
 .box {
   box-shadow: none;
@@ -83,6 +99,9 @@
    The footer at the bottom of the site
    ==================================== */
 
+.site-footer {
+  background: #F9F7F4;
+}
 .site-footer,
 body {
   background-color: #F9F7F4;
