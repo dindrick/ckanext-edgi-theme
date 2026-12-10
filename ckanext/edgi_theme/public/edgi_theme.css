@@ -114,5 +114,10 @@ body {
 }
 /* The link texts in the footer. */
 .site-footer a {
-  color: #F9F7F4;
+  color: #747270;
+  text-decoration: underline;
+}
+
+.site-footer .attribution p {
+  color: #092439; 
 }
