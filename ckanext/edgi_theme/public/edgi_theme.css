@@ -84,10 +84,10 @@ li {
 /* Remove some padding. This makes the bottom edges of the "Welcome to CKAN"
    and "Search Your Data" boxes line up. */
 .module-content:last-child {
-  padding-bottom: 0px;
+/*  padding-bottom: 0px;*/
 }
 .homepage .module-search {
-  padding: 0px;
+/*  padding: 0px;*/
 }
 /* Add a border line between the top and bottom halves of the front page. */
 .homepage [role="main"] {
