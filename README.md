@@ -1,121 +1,20 @@
 # ckanext-edgi-theme
 
-**TODO:** Put a description of your extension here:  What does it do? What features does it have? Consider including some screenshots or embedding a video!
+`ckanext-edgi-theme` provides the theme used by the Environmental Data and Governance Initiative's (EDGI's) CKAN catalog.
 
+This extension is presentation only.
 
-## Requirements
+## Compatibility
 
-**TODO:** For example, you might want to mention here which versions of CKAN this
-extension works with.
+* CKAN 2.11 - working
 
-If your extension works across different versions you can add the following table:
+## Deployment
 
-Compatibility with core CKAN versions:
+Making a change here does not, by itself, deploy anything. The live EDGI CKAN is built by `edgi-govdata-archiving/ckan-docker` (Dockerfile), which installs this extension from an exact hardcoded Git commit:
+``` RUN pip install --no-cache-dir --no-deps https://github.com/edgi-govdata-archiving/ckanext-edgi-theme/archive/2633de983968bd6b64e4fc55b5ab244b4432a9cd.tar.gz ```
 
-| CKAN version    | Compatible?   |
-| --------------- | ------------- |
-| 2.10 and earlier | not tested    |
-| 2.11             | not tested    |
-| 2.12             | not tested    |
-| 2.13             | not tested    |
-
-Suggested values:
-
-* "yes"
-* "not tested" - I can't think of a reason why it wouldn't work
-* "not yet" - there is an intention to get it working
-* "no"
-
-
-## Installation
-
-**TODO:** Add any additional install steps to the list below.
-   For example installing any non-Python dependencies or adding any required
-   config settings.
-
-To install ckanext-edgi-theme:
-
-1. Activate your CKAN virtual environment, for example:
-
-     . /usr/lib/ckan/default/bin/activate
-
-2. Clone the source and install it on the virtualenv
-
-    git clone https://github.com/ todo
-    cd ckanext-edgi-theme
-    pip install -e .
-	pip install -r requirements.txt
-
-3. Add `edgi-theme` to the `ckan.plugins` setting in your CKAN
-   config file (by default the config file is located at
-   `/etc/ckan/default/ckan.ini`).
-
-4. Restart CKAN. For example if you've deployed CKAN with Apache on Ubuntu:
-
-     sudo service apache2 reload
-
-
-## Config settings
-
-None at present
-
-**TODO:** Document any optional config settings here. For example:
-
-	# The minimum number of hours to wait before re-checking a resource
-	# (optional, default: 24).
-	ckanext.spark.some_setting = some_default_value
-
-
-## Developer installation
-
-To install ckanext-edgi-theme for development, activate your CKAN virtualenv and
-do:
-
-    git clone https://github.com/ todo
-    cd ckanext-edgi-theme
-    python setup.py develop
-    pip install -r dev-requirements.txt
-
-
-## Tests
-
-To run the tests, do:
-
-    pytest --ckan-ini=test.ini
-
-
-## Releasing a new version of ckanext-spark
-
-If ckanext-spark should be available on PyPI you can follow these steps to publish a new version:
-
-1. Update the version number in the `setup.py` file. See [PEP 440](http://legacy.python.org/dev/peps/pep-0440/#public-version-identifiers) for how to choose version numbers.
-
-2. Make sure you have the latest version of necessary packages:
-
-    pip install --upgrade setuptools wheel twine
-
-3. Create a source and binary distributions of the new version:
-
-       python setup.py sdist bdist_wheel && twine check dist/*
-
-   Fix any errors you get.
-
-4. Upload the source distribution to PyPI:
-
-       twine upload dist/*
-
-5. Commit any outstanding changes:
-
-       git commit -a
-       git push
-
-6. Tag the new release of the project on GitHub with the version number from
-   the `setup.py` file. For example if the version number in `setup.py` is
-   0.0.1 then do:
-
-       git tag 0.0.1
-       git push --tags
+So after merging a PR here, someone has to go update that pin by hand by updating the commit SHA in the line referenced above
 
 ## License
 
-[AGPL](https://www.gnu.org/licenses/agpl-3.0.en.html)
+GNU Affero General Public License v3 or later. See ```LICENSE```.
